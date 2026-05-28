@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#F7EEE8"/>
+  <text x="32" y="44" font-family="Georgia, 'Cormorant Garamond', serif" font-size="38" font-weight="700" fill="#1A1A1A" text-anchor="middle" letter-spacing="-3">GC</text>
+  <rect x="14" y="30" width="36" height="2.2" fill="#C98B8B"/>
+</svg>

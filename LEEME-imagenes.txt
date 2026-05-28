@@ -1,0 +1,46 @@
+SITIO WEB · Geraldine Cardona · Bar de Cejas en Bogotá
+=======================================================
+13 páginas HTML + componentes modulares + 4 hojas CSS.
+
+IMPORTANTE: ábrelo con Live Server (no con doble clic), de lo
+contrario navbar/footer/WhatsApp no cargan por bloqueo CORS.
+
+IMÁGENES A COLOCAR EN LA RAÍZ (mismos nombres exactos):
+-------------------------------------------------------
+logo.png            -> Logo GC (el del monograma)
+favicon.svg         -> Ya incluido (puedes reemplazarlo)
+profesional.jpeg     -> Foto de Geraldine (usada en index y sobre-mi)
+fondo.jpg           -> Imagen de fondo del hero (index, sobre-mi, contacto)
+
+imagen1.jpg   -> Lifting de pestañas (index, sección destacada)
+imagen2.jpg   -> Cejas / categoría Tienda de Salud y Belleza
+imagen3.jpg   -> Pestañas / categoría Salón de Pestañas
+imagen4.jpg   -> Galería index (diseño de cejas)
+imagen5.jpg   -> Galería index (laminado)
+imagen6.jpg   -> Galería index (pestañas)
+imagen7.jpg   -> Galería index (lifting)
+imagen8.jpg   -> Intro categoría cejas
+imagen9.jpg   -> Diseño de cejas (hero + tarjetas)
+imagen10.jpg  -> Laminado de cejas (hero + tarjetas)
+imagen11.jpg  -> Depilación de cejas (hero + tarjetas)
+imagen12.jpg  -> Intro categoría pestañas
+imagen13.jpg  -> Pestañas clásicas (hero + tarjetas)
+imagen14.jpg  -> Pestañas volumen (hero + tarjetas)
+imagen15.jpg  -> Proceso diseño de cejas
+imagen16.jpg  -> Resultado laminado de cejas
+imagen17.jpg  -> Perfilado / depilación de cejas
+imagen18.jpg  -> Resultado pestañas clásicas
+imagen19.jpg  -> Resultado pestañas volumen
+imagen20.jpeg  -> El espacio (sobre-mi)
+
+ESTRUCTURA SEO LOCAL MASTER:
+  index.html (bar de cejas en Bogotá)
+   ├─ tienda-de-salud-y-belleza-bogota.html
+   │   ├─ diseno-de-cejas-bogota.html
+   │   ├─ laminado-de-cejas-bogota.html
+   │   └─ depilacion-de-cejas-bogota.html
+   ├─ salon-de-pestanas-bogota.html
+   │   ├─ pestanas-pelo-a-pelo-clasicas-bogota.html
+   │   └─ pestanas-pelo-a-pelo-volumen-bogota.html
+   ├─ sobre-mi.html
+   └─ contacto.html
